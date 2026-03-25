@@ -1,0 +1,7 @@
+/* global.css */
+@tailwind native;
+
+/* คุณสามารถใส่สไตล์พื้นฐานเล็กน้อยได้ที่นี่ */
+body {
+  font-family: sans-serif;
+}
